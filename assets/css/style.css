@@ -1,0 +1,222 @@
+@font-face {
+    font-family: "Cinzel Regular";
+    src: url("../fonts/static/._Cinzel-Regular.ttf");
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cinzel Regular";
+    background-color: #0d0f15;
+}
+
+header {
+    background-color: #0d0f15 ;
+    padding: 2rem;
+}
+h1 {
+    color: #d6d6d9;
+    font-size: 3rem;
+}
+
+.list-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+header a {
+    font-size: 1.2rem;
+    color: #cccdd0 ;
+    list-style: none;
+    text-decoration: none;
+}
+
+.game-cover{
+    background-image: url("../images/banner.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 35rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    width: 50%;
+}
+
+.description-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 4rem;
+}
+
+
+.description-container h2 {
+    font-size: 1.5rem;
+    color: #eccfa3;
+    margin-top: 1rem;
+}
+
+.description-container p {
+    font-size: 1rem;
+    color: #a0a3ab;
+    padding-inline: 17rem;
+    margin-top: 2.5rem;
+}
+
+
+.btn-description {
+    margin-top: 3rem;
+    text-decoration: none;
+    background-color: #ba9957;
+    color: #0d0f15;
+    padding-block: 0.7rem;
+    padding-inline: 1.5rem;
+    border-radius: 5px;
+}
+
+
+.actus-container {
+    margin-block: 2rem;
+}
+
+.actus-container h2 {
+    color: #eccfa3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 1.5rem;
+    padding-inline: 4rem;
+    margin-block: 4rem;
+}
+
+.card {
+  background-color: #11131b;
+  border: 0.5px solid #a0a3ab;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: #b4b5b8;
+  max-width: 360px ;
+  flex: 1 1 calc(33.333% - 100px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card h3, p {
+    margin-top: 1rem ;
+    padding: 1rem;
+}
+
+.card p {
+    margin-bottom: 1rem;
+}
+
+
+.card-image {
+    max-width: 100%;
+    border-radius: 15px 15px 0 0;
+}
+
+.newsletter {
+     background-color: #11131b;
+    border: 1px solid #a0a3ab;
+}
+
+.newsletter h2 {
+    color: #eccfa3;
+    font-size: 1.7rem;
+}
+
+.newsletter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    padding: 3rem;
+}
+
+
+input[type="email"] {
+    width: 330px;
+    background-color: #0d0f15;
+    font-family: "Cinzel Regular";
+    padding-block: 0.7rem;
+    padding-inline: 1rem;
+    border-radius: 5px;
+    border: 1px solid #a0a3ab;
+    margin-right: 1rem;
+    color:#a0a3ab ;
+
+}
+
+input[type="submit"] {
+     margin-top: 3rem;
+    text-decoration: none;
+    background-color: #ba9957;
+    color: #0d0f15;
+    padding-block: 0.7rem;
+    padding-inline: 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.footer-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+
+.first-item {
+    width: 7%;
+}
+
+.img-footer {
+    max-width: 100%;
+}
+
+.list-footer a {
+    list-style: none;
+    color: #a0a3ab ;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.list-footer {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.border {
+    border-right: 1px solid #717171;
+    padding-right: 1rem;
+}
